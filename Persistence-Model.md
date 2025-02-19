@@ -40,7 +40,7 @@ interface Transaction {
   id: string; // UUID representing the unique identifier for the transaction
   hash: string; // Unique transaction hash
   type: "Stake" | "Unstake" | "OperationalFunds"; // Type of transaction
-  status: "Pending" | "Success" | "Failure"; // Transaction status
+  status: "Pending" | "Success" | "Failure" | "Not Executed"; // Transaction status
   executionHeight: number; // Block height at which execution occurred
   executionTimestamp: number; // Timestamp of execution (Unix time in milliseconds)
   verificationHeight: number; // Block height at which verification occurred
