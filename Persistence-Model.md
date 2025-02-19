@@ -1,4 +1,4 @@
-# Model Overview
+# Persistence Model
 
 This model describes how user interactions (activities) are executed and tracked through transactions, as well as how nodes are staked or unstaked within a decentralized network environment.
 
