@@ -25,6 +25,7 @@ interface Activity {
   type: "Stake" | "Unstake" | "SendOperationalFunds"; // Type of activity
   transactions: Transaction[]; // Array of related transactions
   status: "Pending" | "Success" | "Failure"
+  seenOn?: number; // timestamp of when  the activity was first seen by the user
 }
 ```
 
