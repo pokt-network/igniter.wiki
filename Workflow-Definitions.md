@@ -1,3 +1,1 @@
-# Workflow Definitions
-
-## Process Activity
+# Process Activity
