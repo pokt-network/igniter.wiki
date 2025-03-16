@@ -22,7 +22,7 @@ interface Response {
 }
 ```
 
-### Support Models
+### StakeDistributionOffer
 
 ```typescript
 interface StakeDistributionOffer {
@@ -32,7 +32,11 @@ interface StakeDistributionOffer {
    rewards: number;
    stakeDistribution: NodeStakeDistributionItem[];
 }
+```
 
+#### StakeDistributionItem
+
+```typescript
 interface NodeStakeDistributionItem {
    bin: '15k' | '30k' | '45k' | '60k' | 'Validator';
    qty: number;
