@@ -26,7 +26,7 @@ interface Response {
 
 ```typescript
 interface StakeDistributionOffer {
-   providerId: string;
+   id: number;
    name: string;
    fee: number;
    rewards: number;
