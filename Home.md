@@ -113,9 +113,11 @@ This will also remove generated secrets and certs from disk:
 - The `postgres-middleman-connection` secret is updated every time a new password is generated.
 - If you want to inspect logs or port-forwards outside of Tilt, run:
 
+```
 kubectl get pods
 kubectl logs <pod-name>
 kubectl port-forward <pod> 3000:3000
+```
 
 ---
 
