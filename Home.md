@@ -11,6 +11,7 @@ Before continuing, make sure you have the following installed:
 - [Docker](https://docs.docker.com/engine/install)
 - [Tilt](https://docs.tilt.dev/install.html)
 - [k3d](https://k3d.io/)
+- [python3](https://www.python.org/downloads)
 
 ### Tilt cluster notes
 
@@ -33,6 +34,14 @@ Verify it's working:
 kubectl get nodes
 ```
 
+The output is something like this:
+
+```
+NAME                   STATUS   ROLES                  AGE   VERSION
+k3d-igniter-server-0   Ready    control-plane,master   16s   v1.31.5+k3s1
+```
+
+
 ---
 
 ## 📦 Step 2: Install the CloudNativePG Operator
@@ -44,16 +53,21 @@ deploy/postgres/operator
 Install it with:
 
 ```
-kubectl apply -k deploy/postgres/operator
+kubectl apply --server-side -f deploy/postgres/operator
 ```
 
 You can confirm it is running:
 
 ```
-kubectl get pods -A
+kubectl get pods -n cnpg-system
 ```
 
 You should see a pod like `cloudnative-pg-controller-manager-xxxx` in a Running state.
+
+```
+NAME                                       READY   STATUS    RESTARTS   AGE
+cnpg-controller-manager-5d478566fb-z29x5   1/1     Running   0          33s
+```
 
 ---
 
