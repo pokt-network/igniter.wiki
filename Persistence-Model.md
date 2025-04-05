@@ -71,6 +71,24 @@ interface Node {
 
 ### Provider
 
+```typescript
+export interface Provider {
+  id: number;
+  name: string;
+  publicKey: string;
+  url: string;
+  enabled: boolean;
+  visible: boolean;
+  fee: string;
+  domains: string[];
+  minimumStake: number;
+  operationalFunds: number;
+  createdAt: Date | null;
+  updatedAt: Date | null;
+}
+
+```
+
 #### Description
 
 Stores all relevant information associated to a given service provider.
