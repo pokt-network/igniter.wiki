@@ -44,6 +44,7 @@ interface Transaction {
   executionHeight: number; // Block height at which execution occurred
   executionTimestamp: number; // Timestamp of execution (Unix time in milliseconds)
   verificationHeight: number; // Block height at which verification occurred
+  fromAddress: string;
   verificationTimestamp: number; // Timestamp of verification (Unix time in milliseconds)
   dependsOn: string; // UUID of the transaction this one depends on
   signedPayload: string; // Signed payload of the transaction
