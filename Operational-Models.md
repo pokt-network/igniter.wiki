@@ -38,7 +38,7 @@ interface StakeDistributionOffer {
 
 ```typescript
 interface NodeStakeDistributionItem {
-   bin: '15k' | '30k' | '45k' | '60k' | 'Validator';
+   amount: number;
    qty: number;
 }
 ```
