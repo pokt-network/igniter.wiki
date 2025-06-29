@@ -1,6 +1,16 @@
 # Igniter Staking Flow - System Overview
 
-This document outlines the architecture and process flow for the **Igniter staking system**, which facilitates Pocket Network (POKT) staking by orchestrating interactions between users, providers, and the blockchain.
+> **📢 Transition Notice (v1 Deprecated)**
+>
+> This document describes the **v1 architecture** of the Igniter staking flow, used from its initial concept through June 2025.
+>
+> As of **July 2025**, a new architecture (**v2**) is being developed to accommodate for changes introduced in the Shannon protocol upgrade.
+>
+> You are viewing the **soon to be archived v1 flow**.  
+> For the latest architecture, visit 👉 [Staking Flow v2](./staking-flow-v2.md).
+>
+> A complete summary of changes and rationale is available in 👉 [Architecture Evolution](./architecture-evolution.md).
+
 
 ---
 
