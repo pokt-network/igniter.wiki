@@ -14,10 +14,10 @@ Enable end users to easily stake POKT using a web dapp, with key provisioning an
 
 ### 🔹 End User
 
-* Interacts via the **Middleman Web Dapp**.
+* Interacts via the **StakeIgniter Web Dapp**.
 * Signs transactions using the **Soothe Wallet Extension**.
 
-### 🔹 Middleman
+### 🔹 Stake Igniter
 
 * Web-based dapp used to:
 
@@ -113,7 +113,7 @@ Enable end users to easily stake POKT using a web dapp, with key provisioning an
 
 ## 📌 Diagram Reference
 
-See `staking-flow.png` for a visual overview of the above steps.
+![image](https://github.com/user-attachments/assets/d224d807-b3eb-4f69-8c00-3323a02cbcbd)
 
 ---
 
