@@ -8,7 +8,7 @@
 >
 > You are viewing the soon to be deprecated **v1** flow. For the latest architecture, visit 👉 [Igniter Staking Flow (v2)](./Igniter-Staking-Flow-(v2)).
 >
-> A complete summary of changes and rationale is available in 👉 [Architecture Evolution](./Igniter-Staking-Architecture-Evolution).
+> A complete summary of changes and rationale is available in 👉 [Architecture Evolution](./Igniter-Staking-Architecture).
 
 
 ---
