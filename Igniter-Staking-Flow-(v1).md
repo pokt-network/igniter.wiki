@@ -1,8 +1,8 @@
 # Igniter Staking Flow - System Overview
 
-> **📢 Transition Notice (v1 Deprecated)**
+> **📢 Transition Notice**
 >
-> This document describes the **v1 architecture** of the Igniter staking flow, used from its initial concept through June 2025.
+> This document describes the **v1** architecture of the Igniter staking flow, used from its initial concept through June 2025.
 >
 > As of **July 2025**, a new architecture (**v2**) is being developed to accommodate for changes introduced in the Shannon protocol upgrade.
 >
