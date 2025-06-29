@@ -24,7 +24,7 @@ Enable end users to easily stake POKT using a web dapp, with key provisioning an
   * Select amount and provider.
   * Orchestrate transaction creation.
   * Request keys and metadata from Providers.
-* Includes a **Temporal Workflow Worker** that:
+* Includes **Automated workflows** that:
 
   * Periodically checks for pending transactions.
   * Broadcasts and verifies transactions via RPC.
@@ -32,13 +32,14 @@ Enable end users to easily stake POKT using a web dapp, with key provisioning an
 
 ### 🔹 Provider
 
-* Offers node key generation and configuration services.
+* Offers node key generation and services configuration.
 * Exposes API endpoints to:
 
   * Generate new wallet keys (node keys).
   * Include service metadata (e.g., per-service revenue share).
-* Maintains its own **Temporal Workflow Worker** to support orchestration.
-* Stores generated keys in a dedicated database.
+
+* Stores generated keys in a dedicated database. (Private keys encrypted)
+* Allows exporting these generated in a relay miner friendly format
 
 ### 🔹 RPC / REST
 
@@ -49,7 +50,7 @@ Enable end users to easily stake POKT using a web dapp, with key provisioning an
 
 ### 🔹 Databases
 
-* **Transactions DB** (Middleman):
+* **Transactions DB** (Igniter):
 
   * Stores signed transactions and metadata.
 * **Keys DB** (Provider):
@@ -62,13 +63,14 @@ Enable end users to easily stake POKT using a web dapp, with key provisioning an
 
 ### 1. Initiation
 
-* User opens the Middleman dapp.
+* User selects stake on the home page of the Igniter web DApp
+* Selects the desired owner address for this stake (if connected with multiple accounts)
 * Selects amount to stake.
 * Chooses from a list of available providers.
 
 ### 2. Provider Interaction
 
-* Middleman calls selected Provider:
+* Igniter DApp calls the user selected Provider:
 
   * Generates new node wallet keys.
   * Configures supplier metadata (services and revenue share).
@@ -77,17 +79,16 @@ Enable end users to easily stake POKT using a web dapp, with key provisioning an
 
 ### 3. Transaction Preparation
 
-* Middleman uses the supplied keys and metadata to prepare the staking transaction.
+* Igniter uses the supplied keys and metadata to prepare the staking transaction.
 * Prompts user to sign transaction using the Soothe Wallet Extension.
 * Signed transaction is stored in the Transactions DB.
 
 ### 4. Broadcast and Verification
 
-* A **periodic Temporal workflow** in Middleman picks up pending transactions.
+* A **periodic workflow** in the Igniter companion worker picks up pending transactions.
 * Broadcasts transaction to the blockchain via RPC.
-* Marks transaction as "verifying".
-* Queries the blockchain after 1 block (\~30s).
-* Once confirmed, marks transaction as verified.
+* Queries the blockchain for at least 1 block after the submission (\~30s).
+* Once confirmed, marks transaction as Success or Failure.
 
 ---
 
@@ -98,7 +99,7 @@ Enable end users to easily stake POKT using a web dapp, with key provisioning an
   * Pre-configure supported services.
   * Assign revenue share percentages.
   * Manage node keys (currently new per request, but importable in the future).
-* Providers operate independently, allowing the Middleman to support multiple providers.
+* Providers operate independently, allowing the Igniter to support multiple providers.
 
 ---
 
@@ -107,7 +108,7 @@ Enable end users to easily stake POKT using a web dapp, with key provisioning an
 * Key generation is currently **non-deterministic** (new wallets).
 * Future updates will allow **manual key management** by providers.
 * System is designed for **asynchronous processing**, decoupling signature and broadcast phases.
-* Transaction integrity and timing is maintained via **Temporal workflows**.
+* Transaction integrity and timing is maintained via **workflows**.
 
 ---
 
