@@ -51,9 +51,11 @@ This document tracks major architectural changes to the **Igniter staking flow**
 
 ### Goals of the Transition
 - Support new staking rules and behaviors introduced by Shannon.
+  - Prepare for user selected services
+  - Prepare for a world where users can no longer change services on their suppliers. See https://github.com/pokt-network/poktroll/pull/1524
 - Improve system resilience by detecting and repairing inconsistencies automatically.
 - Reduce operational overhead by shifting long-term consistency management to the provider.
-- Enable alerting and observability into key lifecycle events and misconfigurations.
+- Enable alerting and observability into key life-cycle events and mis-configurations.
 
 ---
 
